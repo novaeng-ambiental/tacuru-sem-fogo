@@ -1,0 +1,636 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Tacuru Sem Fogo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Site de educação ambiental de Tacuru/MS sobre prevenção a queimadas, com conteúdo, jogo, atividades e a memória da Campanha Tacuru Sem Fogo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/logos/emblema-64.png">
+<link rel="apple-touch-icon" href="assets/img/logos/emblema-192.png">
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="topo__in">
+    <a class="topo__marca" href="#inicio" aria-label="Tacuru Sem Fogo, início">
+      <span class="selo selo--mini"><img src="assets/img/logos/tacuru-sem-fogo-sm.webp" alt="" width="180" height="180"></span>
+      <span class="topo__nome">Tacuru<br><b>sem fogo</b></span>
+    </a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Seções">
+      <a href="#territorio">Território</a>
+      <a href="#fogo">Entender o fogo</a>
+      <a href="#biomas">Biomas</a>
+      <a href="#perder">O que o fogo leva</a>
+      <a href="#prevenir">Prevenir</a>
+      <a href="#aprender">Aprender</a>
+      <a href="#denuncia">Denúncia</a>
+      <a href="#memoria">Memória</a>
+      <a href="#outros-projetos">Outros projetos</a>
+    </nav>
+    <a class="alerta" href="#denuncia">Viu fogo? <b>193</b></a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- INÍCIO -->
+<section id="inicio" class="hero">
+  <div class="faixa hero__in">
+    <div class="hero__texto">
+      <p class="sobretitulo">Educação ambiental · Tacuru/MS</p>
+      <p class="hero__lema"><span>Conhecer para valorizar.</span> <span class="hero__lema-2">Valorizar para proteger.</span></p>
+      <p class="hero__lead">Um lugar para entender o fogo, conhecer o que a estiagem põe em risco e descobrir o que cada um pode fazer para proteger o Cerrado, a Mata Atlântica, a APA da Bacia do Iguatemi e as Terras Indígenas Sassoró e Jaguapiré.</p>
+      <p class="hero__lead hero__lead--2">Este site leva adiante a educação ambiental feita nas escolas, nas ruas e no campo pela Campanha Tacuru Sem Fogo, e guarda a memória dela.</p>
+      <div class="hero__acoes">
+        <a class="botao" href="#territorio">Começar</a>
+        <a class="botao botao--linha" href="#denuncia">Canais de denúncia</a>
+      </div>
+    </div>
+    <div class="hero__arte">
+      <figure class="hero__foto"><img src="assets/img/fotos/fogo-linha.webp" alt="Fogo avançando sobre o capim seco, com uma árvore no meio das chamas" width="1600" height="1067"></figure>
+      <h1 class="hero__selo"><img src="assets/img/logos/tacuru-sem-fogo.webp" alt="Tacuru sem fogo. Conhecer para valorizar. Valorizar para proteger." width="627" height="627"></h1>
+      <figure class="hero__arara"><img src="assets/img/fotos/arara.webp" alt="Arara-canindé pousada em um galho" width="912" height="1300"></figure>
+      <span class="ast ast--1" aria-hidden="true">✳</span>
+      <span class="ast ast--2" aria-hidden="true">✳</span>
+    </div>
+    <nav class="atalhos" aria-label="Caminhos pelo site">
+      <a href="#territorio"><b>Conhecer</b><span>o território que queremos proteger</span></a>
+      <a href="#fogo"><b>Entender</b><span>como o fogo começa e se espalha</span></a>
+      <a href="#prevenir"><b>Proteger</b><span>o que cada um pode fazer</span></a>
+      <a href="#denuncia"><b>Acionar</b><span>quem chamar quando vir fogo</span></a>
+    </nav>
+    <p class="hero__credito">Fotos: Vinícius Mendonça / Ibama (ago. 2016, CC BY 2.0), Parque Indígena do Xingu (MT); Bernard Dupont (2016, CC BY-SA 2.0), Poconé (MT). Imagens ilustrativas.</p>
+  </div>
+</section>
+
+<div class="lema" aria-label="Frase da campanha">
+  <p class="faixa lema__in"><span>Cidade</span><i aria-hidden="true">✳</i><span>Campo</span><i aria-hidden="true">✳</i><span>Aldeia</span><em>Um só Tacuru. Uma só responsabilidade.</em></p>
+</div>
+
+<!-- TERRITÓRIO -->
+<section id="territorio" class="secao secao--funda">
+  <div class="faixa">
+    <header class="cab">
+      <p class="etiqueta">O Tacuru que queremos proteger</p>
+      <h2>Dois biomas, uma APA e <em>duas Terras Indígenas</em></h2>
+      <p class="lead">Tacuru está na fronteira e é espaço de presença histórica dos povos Guarani e Kaiowá. O município reúne Cerrado e Mata Atlântica, a APA da Bacia do Iguatemi e as Terras Indígenas Sassoró e Jaguapiré.</p>
+    </header>
+
+    <div class="territorio">
+      <figure class="mapa">
+        <div class="mapa__abas" role="tablist" aria-label="Ver o território">
+          <button type="button" role="tab" id="aba-mapa" aria-selected="true" aria-controls="painel-mapa">Mapa</button>
+          <button type="button" role="tab" id="aba-sat" aria-selected="false" aria-controls="painel-sat">Satélite</button>
+        </div>
+        <div class="mapa__quadro">
+          <img id="painel-mapa" role="tabpanel" aria-labelledby="aba-mapa" src="assets/img/fotos/mapa-tis.webp" alt="Mapa do município de Tacuru com as Terras Indígenas Sassoró, ao norte, e Jaguapiré, ao sul" width="1400" height="933">
+          <img id="painel-sat" role="tabpanel" aria-labelledby="aba-sat" src="assets/img/fotos/satelite-tis.webp" alt="Imagem de satélite de Tacuru com o contorno do município e das Terras Indígenas Sassoró e Jaguapiré" width="1600" height="1067" hidden>
+        </div>
+        <figcaption id="mapa-leg">Mapa: NOVAeng, com dados da Funai (Terras Indígenas, 2026) e do IBGE (Malha Municipal).</figcaption>
+      </figure>
+
+      <div class="territorio__dados">
+        <dl class="cifras">
+          <div><dt>Biomas</dt><dd>Cerrado e Mata Atlântica</dd></div>
+          <div><dt>Unidade de Conservação</dt><dd>APA da Bacia do Iguatemi em Tacuru</dd></div>
+          <div><dt>TI Jaguapiré</dt><dd><span class="num">2.342 ha</span> · Guarani Kaiowá</dd></div>
+          <div><dt>TI Sassoró</dt><dd><span class="num">1.923 ha</span> · Guarani Kaiowá</dd></div>
+          <div><dt>População</dt><dd><span class="num">11.205</span> habitantes (IBGE, 2025)</dd></div>
+        </dl>
+        <div class="porque">
+          <p>A prevenção aos incêndios ajuda a conservar a água usada no abastecimento e na produção, e protege a agricultura e a economia local, que dependem dos recursos naturais.</p>
+          <p class="porque__chave">Proteger Tacuru é cuidar do território, das pessoas, da cultura e das oportunidades das próximas gerações.</p>
+        </div>
+        <p class="nota">Fontes: Projeto da Campanha, NOVAeng (2026); áreas das TIs na base da Funai, consultada em 09/10/2026.</p>
+      </div>
+    </div>
+
+    <ul class="fototira" aria-label="Paisagens e fauna da região">
+      <li><figure><img src="assets/img/fotos/veado-varzea.webp" alt="Veado no meio do capim alto de uma várzea" width="1600" height="900" loading="lazy"><figcaption>Veado na várzea, Parque Estadual das Várzeas do Rio Ivinhema (MS). Foto: Erick Caldas Xavier (2015, CC BY-SA 4.0).</figcaption></figure></li>
+      <li><figure><img src="assets/img/fotos/rio-amambai.webp" alt="Rio de águas escuras com mata ciliar e campo ao fundo" width="1600" height="1004" loading="lazy"><figcaption>Rio Amambai (MS), Cone Sul. Foto: Erivelton Miranda (2007, CC BY-SA 3.0), recortada.</figcaption></figure></li>
+    </ul>
+    <p class="nota">Rios, matas, várzeas e a fauna que vive neles: são exemplos do que temos que proteger, mesmo que estas fotos não sejam de Tacuru.</p>
+  </div>
+</section>
+
+<div class="divisor" aria-hidden="true"><span>✳</span></div>
+
+<!-- ENTENDER O FOGO -->
+<section id="fogo" class="secao">
+  <div class="faixa">
+    <header class="cab">
+      <p class="etiqueta">Entendendo o fogo</p>
+      <h2>Para prevenir, <em>primeiro é preciso entender</em></h2>
+      <p class="lead">O fogo precisa de três coisas para existir. Tire uma delas e ele não se mantém. É nessa ideia que a prevenção se apoia.</p>
+    </header>
+
+    <div class="triangulo" id="triangulo">
+      <div class="triangulo__arte" aria-hidden="true">
+        <svg viewBox="0 0 300 270" id="tri-svg">
+          <polygon points="150,14 286,252 14,252" fill="none" stroke="#b9dcf2" stroke-width="3"/>
+          <line class="tri-lado" data-lado="calor" x1="150" y1="14" x2="14" y2="252"/>
+          <line class="tri-lado" data-lado="comburente" x1="150" y1="14" x2="286" y2="252"/>
+          <line class="tri-lado" data-lado="combustivel" x1="14" y1="252" x2="286" y2="252"/>
+          <g id="tri-chama"><path d="M150 92c10 26 42 40 42 78a42 42 0 0 1-84 0c0-20 12-30 20-44 6 14 14 20 14 20 0-20-2-36 8-54z" fill="#e2531d"/><path d="M150 150c6 12 18 18 18 34a18 18 0 0 1-36 0c0-10 6-16 10-22 2 6 6 8 6 8 0-8 0-14 2-20z" fill="#f6b53a"/></g>
+          <g id="tri-apagado" opacity="0"><path d="M126 200c10-16 38-16 48 0" fill="none" stroke="#55607a" stroke-width="4" stroke-linecap="round"/><path d="M138 182c-6-12 4-20 0-32M158 182c-6-12 4-20 0-32" fill="none" stroke="#b9dcf2" stroke-width="4" stroke-linecap="round"/></g>
+        </svg>
+      </div>
+      <div class="triangulo__ctrl">
+        <p class="triangulo__instr">Toque em um lado do triângulo para retirá-lo:</p>
+        <div class="triangulo__botoes" role="group" aria-label="Lados do triângulo do fogo">
+          <button type="button" data-lado="combustivel" aria-pressed="true"><b>Combustível</b><span>folhas secas, capim, galhos, lixo</span></button>
+          <button type="button" data-lado="comburente" aria-pressed="true"><b>Comburente</b><span>o oxigênio do ar</span></button>
+          <button type="button" data-lado="calor" aria-pressed="true"><b>Calor</b><span>uma faísca, uma bituca, uma chama</span></button>
+        </div>
+        <p class="triangulo__msg" id="tri-msg" aria-live="polite">Com os três lados juntos, o fogo queima.</p>
+      </div>
+    </div>
+    <p class="nota">Fonte: os elementos do triângulo do fogo (combustível, comburente e calor) seguem o material de formação de brigadistas escolares da Defesa Civil do Paraná (Módulo 5). O combustível do incêndio florestal são as folhas secas acumuladas na vegetação (ICMBIO et al., 2025).</p>
+
+    <div class="defs">
+      <article class="def def--incendio">
+        <p class="def__tipo">Fora de controle</p>
+        <h3>Incêndio florestal</h3>
+        <p>Qualquer fogo não controlado e não planejado sobre florestas e outras formas de vegetação, nativa ou plantada, que exija resposta.</p>
+      </article>
+      <article class="def">
+        <p class="def__tipo">Planejado e autorizado</p>
+        <h3>Queima controlada</h3>
+        <p>Uso planejado, monitorado e controlado do fogo, para fins agrossilvipastoris, em áreas determinadas e sob condições específicas.</p>
+      </article>
+      <article class="def">
+        <p class="def__tipo">Planejado para conservar</p>
+        <h3>Queima prescrita</h3>
+        <p>Uso planejado do fogo para conservação, pesquisa ou manejo, com objetivos definidos em um plano de manejo integrado do fogo.</p>
+      </article>
+      <article class="def">
+        <p class="def__tipo">Prática ancestral</p>
+        <h3>Uso tradicional do fogo</h3>
+        <p>Prática de povos indígenas, quilombolas e outras comunidades tradicionais, ligada à agricultura, à cultura e à gestão do próprio território, adaptada às condições de hoje.</p>
+      </article>
+    </div>
+    <p class="nota">Fonte: Lei nº 14.944, de 31 de julho de 2024, que institui a Política Nacional de Manejo Integrado do Fogo, art. 2º, I a IV.</p>
+
+    <div class="duas duas--espalha">
+      <div>
+        <h3 class="sub sub--primeira">Como o fogo se espalha</h3>
+        <p class="texto-corrido">A propagação de um incêndio depende da vegetação, da temperatura, do vento e da umidade do ar. Quanto mais quente, seco e ventoso o dia, mais difícil fica controlar o fogo.</p>
+        <ul class="fatores fatores--linha">
+          <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29V14M16 18c-3-1-6-4-6-8 3 0 6 2 6 6M16 16c3-1 6-3 6-7-3 0-6 2-6 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 29h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Vegetação seca</li>
+          <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Calor</li>
+          <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12h16a4 4 0 1 0-4-4M4 18h21a4 4 0 1 1-4 4M4 24h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Vento</li>
+          <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5c-4 7-7 11-7 15a7 7 0 0 0 14 0c0-4-3-8-7-15z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 27L23 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Ar seco</li>
+        </ul>
+        <p class="nota">Fonte: ICMBio, Ibama, Rede Biota Cerrado e UnB (2025), Cartilha sobre Incêndios Florestais e Manejo Integrado do Fogo.</p>
+      </div>
+      <div>
+        <h3 class="sub sub--primeira">De onde vem o fogo</h3>
+        <div class="origens">
+          <div class="origem"><b>Natural</b><p>Raios.</p></div>
+          <div class="origem origem--humana"><b>Humana, por descuido</b><p>Queima de lixo e de pastagem que foge do controle, fogueiras e churrascos mal apagados, falhas na rede elétrica.</p></div>
+          <div class="origem origem--humana"><b>Humana, de propósito</b><p>Fogo ateado de forma criminosa. Possíveis incendiários devem ser denunciados aos órgãos competentes.</p></div>
+        </div>
+        <p class="nota">Fonte: ICMBio et al. (2025), perguntas 11 e 12 da cartilha.</p>
+      </div>
+    </div>
+
+    <blockquote class="chave">
+      <p>Você escolhe onde o fogo começa. <em>O vento pode decidir até onde ele vai.</em></p>
+    </blockquote>
+
+    <h3 class="sub">O fogo em Mato Grosso do Sul em 2026</h3>
+    <div class="agora">
+      <div class="biomas" role="img" aria-label="Área queimada em MS de 1º de janeiro a 17 de agosto. Cerrado: 36.021 hectares em 2025 e 18.587 em 2026, queda de 48,4%. Mata Atlântica: 3.963 hectares em 2025 e 2.447 em 2026, queda de 38,2%.">
+        <article class="bioma">
+          <div class="bioma__cab"><h3>Cerrado</h3><p class="bioma__var">−48,4%</p></div>
+          <div class="barra"><span class="barra__ano">2025</span><span class="barra__trilho" style="--p:100%"><span class="barra__fill"></span><span class="barra__val">36.021 ha</span></span></div>
+          <div class="barra barra--2026"><span class="barra__ano">2026</span><span class="barra__trilho" style="--p:51.6%"><span class="barra__fill"></span><span class="barra__val">18.587 ha</span></span></div>
+        </article>
+        <article class="bioma">
+          <div class="bioma__cab"><h3>Mata Atlântica</h3><p class="bioma__var">−38,2%</p></div>
+          <div class="barra"><span class="barra__ano">2025</span><span class="barra__trilho" style="--p:100%"><span class="barra__fill"></span><span class="barra__val">3.963 ha</span></span></div>
+          <div class="barra barra--2026"><span class="barra__ano">2026</span><span class="barra__trilho" style="--p:61.7%"><span class="barra__fill"></span><span class="barra__val">2.447 ha</span></span></div>
+          <p class="bioma__obs">Número de eventos de fogo: em alta no período.</p>
+        </article>
+        <p class="biomas__escala">Cada bioma tem a sua escala: a barra de 2025 vale 100%.</p>
+      </div>
+      <aside class="alerta-mapa">
+        <p class="alerta-mapa__t">Mapa de risco de incêndio · agosto a outubro de 2026</p>
+        <p class="niveis__rot">Nível de risco, não é ano</p>
+        <ul class="niveis" aria-label="Níveis de risco predominantes em MS, do menor para o maior">
+          <li class="nivel nivel--atencao">Atenção</li>
+          <li class="niveis__seta" aria-hidden="true">›</li>
+          <li class="nivel nivel--alerta">Alerta</li>
+        </ul>
+        <p class="alerta-mapa__obs">Este quadro mede o risco de novos incêndios, não a área queimada. Ele não tem relação com as barras de 2025 e 2026.</p>
+      </aside>
+    </div>
+    <p class="nota">Fonte: CEMTEC; ASBOM. Informativo nº 03/CICOE-PEMIF/2026, Monitoramento de Incêndios Florestais de MS, período de 1º de janeiro a 17 de agosto de 2026, citado no Projeto da Campanha.</p>
+  </div>
+</section>
+
+<!-- BIOMAS -->
+<section id="biomas" class="secao secao--funda">
+  <div class="faixa">
+    <header class="cab">
+      <p class="etiqueta">Cerrado e Mata Atlântica</p>
+      <h2>Dois biomas, <em>duas relações com o fogo</em></h2>
+      <p class="lead">Tacuru tem os dois. E eles não reagem ao fogo da mesma forma.</p>
+    </header>
+    <div class="biomas-cmp">
+      <article class="bioma-card">
+        <img src="assets/img/fotos/seriema.webp" alt="Seriema caminhando no campo seco" width="1600" height="1067" loading="lazy">
+        <div class="bioma-card__txt">
+          <h3>Campos e savanas do Cerrado</h3>
+          <p>Tendem a queimar naturalmente. Muitas plantas têm casca grossa, frutos que isolam o calor e reservas embaixo da terra, e rebrotam poucos dias depois do fogo.</p>
+          <p class="bioma-card__alerta">Mas isso não torna o incêndio inofensivo: todo fogo causa danos.</p>
+        </div>
+      </article>
+      <article class="bioma-card bioma-card--mata">
+        <img src="assets/img/fotos/rio-parana-mata.webp" alt="Rio largo visto do alto, com mata densa na margem" width="1600" height="900" loading="lazy">
+        <div class="bioma-card__txt">
+          <h3>Florestas, como as da Mata Atlântica</h3>
+          <p>São sensíveis ao fogo, porque não convivem com ele naturalmente.</p>
+          <p class="bioma-card__alerta">O fogo pode destruir em minutos o que a natureza leva décadas para recuperar.</p>
+        </div>
+      </article>
+    </div>
+    <p class="nota">Fonte: ICMBio et al. (2025), Cartilha sobre Incêndios Florestais e Manejo Integrado do Fogo, sobre os campos, savanas e florestas, e pergunta 4. A frase sobre as décadas de recuperação é do folder da campanha. Fotos: seriema, Giles Laurent (2024, CC BY-SA 4.0), Parque Estadual Encontro das Águas (MT); Rio Paraná, Erick Caldas Xavier (2019, CC BY-SA 4.0), Parque Nacional de Ilha Grande (MS).</p>
+  </div>
+</section>
+
+<!-- O QUE O FOGO LEVA -->
+<section id="perder" class="secao">
+  <div class="faixa duas duas--perder">
+    <div class="perder__txt">
+      <header class="cab">
+        <p class="etiqueta">O que o fogo leva</p>
+        <h2>Quando o fogo passa, <em>leva junto</em></h2>
+      </header>
+      <ul class="perdas">
+        <li>Biodiversidade e recursos hídricos</li>
+        <li>Produção rural e desenvolvimento sustentável</li>
+        <li>Área de Proteção Ambiental e Terras Indígenas</li>
+        <li>Cultura Guarani e Kaiowá e identidade fronteiriça</li>
+        <li>Qualidade de vida das gerações atuais e futuras</li>
+      </ul>
+      <div class="destaques">
+        <p>Muitos animais silvestres não conseguem escapar das chamas.</p>
+        <p>O fogo pode destruir em minutos o que a natureza leva décadas para recuperar.</p>
+      </div>
+      <p class="nota">Fonte: folder da Campanha Tacuru Sem Fogo, NOVAeng (2026).</p>
+    </div>
+    <figure class="perder__foto">
+      <img src="assets/img/fotos/fogo-aereo.webp" alt="Linha de fogo e fumaça avançando sobre a floresta, vista do alto" width="1600" height="1436" loading="lazy">
+      <span class="ast" aria-hidden="true">✳</span>
+      <figcaption>Foto: Vinícius Mendonça / Ibama (ago. 2016, CC BY 2.0), Parque Indígena do Xingu (MT). Imagem ilustrativa.</figcaption>
+    </figure>
+  </div>
+
+  <div class="faixa">
+    <div class="saude">
+      <div class="saude__cab">
+        <p class="etiqueta">E a fumaça?</p>
+        <h3>A fumaça também chega à cidade</h3>
+        <p>A fumaça das queimadas tem partículas muito finas, que entram fundo no sistema respiratório. Ela pode agravar doenças respiratórias e do coração, e o ar seco piora esse efeito.</p>
+        <p><b>Mais vulneráveis:</b> crianças menores de 5 anos, pessoas acima de 60 anos, gestantes e quem tem doenças do coração, respiratórias ou da imunidade.</p>
+      </div>
+      <ul class="saude__dicas">
+        <li>Fique em lugares fechados e protegidos da fumaça, com portas e janelas fechadas nas horas de mais poluição.</li>
+        <li>Se precisar sair, use máscara N95, PFF2 ou P100, cobrindo nariz e boca.</li>
+        <li>Evite esforço físico e exercício ao ar livre, principalmente entre 12h e 16h.</li>
+        <li>Beba mais água.</li>
+        <li>Limpe as cinzas com pano úmido.</li>
+      </ul>
+    </div>
+    <p class="nota">Fonte: Ministério da Saúde, informe Monitoramento de Incêndios Florestais para Vigilância em Saúde, divulgado pela Agência Gov em 21/07/2026.</p>
+  </div>
+</section>
+
+<div class="divisor" aria-hidden="true"><span>✳</span></div>
+
+<!-- PREVENIR -->
+<section id="prevenir" class="secao">
+  <div class="faixa">
+    <header class="cab">
+      <p class="etiqueta">O que cada um pode fazer</p>
+      <h2>A prevenção cabe <em>no dia a dia</em></h2>
+      <p class="lead">Em casa, na roça, na estrada ou na festa, cada lugar tem os seus cuidados.</p>
+    </header>
+
+    <div class="lugares">
+      <article class="lugar">
+        <h3>Em casa e no quintal</h3>
+        <ul class="setas">
+          <li>Não queime lixo, folhas, galhos ou outros resíduos.</li>
+          <li>Mantenha terrenos e quintais limpos, sem usar fogo, evitando o acúmulo de vegetação seca e de materiais inflamáveis.</li>
+          <li>Apague por completo a churrasqueira e a fogueira depois de usar.</li>
+        </ul>
+      </article>
+      <article class="lugar">
+        <h3>Na roça</h3>
+        <ul class="setas">
+          <li>Use o fogo só com autorização do órgão ambiental e com os cuidados necessários.</li>
+          <li>Em Mato Grosso do Sul, a queima controlada é pedida ao IMASUL.</li>
+          <li>Não deixe o fogo da queima de pastagem fugir do controle.</li>
+        </ul>
+      </article>
+      <article class="lugar">
+        <h3>Na estrada e no lazer</h3>
+        <ul class="setas">
+          <li>Não descarte bitucas de cigarro em áreas de vegetação.</li>
+          <li>Não solte balões de ar quente.</li>
+          <li>Não acenda fogueira perto da vegetação.</li>
+        </ul>
+      </article>
+      <article class="lugar lugar--viu">
+        <h3>Viu fogo?</h3>
+        <ul class="setas">
+          <li>Ligue na hora para o Corpo de Bombeiros: 193.</li>
+          <li>Não vá até o local do incêndio.</li>
+          <li>Não pegue animais feridos. Avise as autoridades.</li>
+        </ul>
+        <a class="botao botao--claro" href="#denuncia">Todos os canais de denúncia</a>
+      </article>
+    </div>
+    <p class="nota">Fontes: folder, carrosséis e legendas da Campanha Tacuru Sem Fogo, NOVAeng (2026); ICMBio et al. (2025), perguntas 11 a 13; IMASUL, Diretoria Florestal, regras de uso do fogo e PMIF (2025).</p>
+
+    <aside class="lei">
+      <p class="lei__selo">É proibido</p>
+      <p class="lei__texto">Queimar mato, lixo, folhas, galhos, madeira e outros resíduos nas vias públicas e nos imóveis da zona urbana e do seu entorno. Pneus, borrachas e plásticos não podem ser queimados nem em incinerador ou churrasqueira.</p>
+      <p class="lei__ref">Lei Municipal nº 1.807, de 12 de março de 2025</p>
+      <hr>
+      <p class="lei__texto lei__texto--menor">Na lei federal, a Política Nacional de Resíduos Sólidos proíbe a queima de resíduos sólidos a céu aberto ou em recipientes, instalações e equipamentos não licenciados.</p>
+      <p class="lei__ref">Lei nº 12.305/2010, art. 47, III</p>
+    </aside>
+  </div>
+</section>
+
+<!-- APRENDER -->
+<section id="aprender" class="secao">
+  <div class="faixa">
+    <header class="cab">
+      <p class="etiqueta">Para professores e estudantes</p>
+      <h2>Teste o que <em>você aprendeu</em></h2>
+      <p class="lead">Atividades para fazer sozinho, em dupla ou com a turma. Cada resposta mostra de onde vem a informação.</p>
+    </header>
+    <div class="atividades">
+      <article class="atividade" id="quiz">
+        <p class="atividade__tipo">Quiz · 10 perguntas</p>
+        <h3>Verdadeiro ou falso?</h3>
+        <ol class="quiz" id="quiz-lista"></ol>
+        <div class="quiz__fim" id="quiz-fim" hidden>
+          <p id="quiz-placar"></p>
+          <button type="button" class="botao botao--linha" id="quiz-refazer">Refazer o quiz</button>
+        </div>
+      </article>
+      <article class="atividade atividade--check" id="checklist">
+        <p class="atividade__tipo">Checklist · para fazer em casa</p>
+        <h3>Meu quintal está seguro?</h3>
+        <p>Marque o que já acontece na sua casa.</p>
+        <ul class="check" id="check-lista"></ul>
+        <div class="check__res" id="check-res" aria-live="polite"></div>
+        <button type="button" class="botao botao--linha" id="check-limpar">Limpar marcações</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- JOGO -->
+<section id="jogo" class="secao secao--funda">
+  <div class="faixa">
+    <header class="cab">
+      <p class="etiqueta">Jogo</p>
+      <h2>Até onde o vento leva</h2>
+      <p class="lead">Antes da estiagem, você percorre a paisagem e encontra o que pode começar um incêndio, mas só dá tempo de resolver três situações. Depois, o tempo seca, o vento sopra e o que sobrou vira fogo. Um morador atento avisa o Corpo de Bombeiros, que entra em ação para controlar as chamas.</p>
+    </header>
+
+    <div class="jogo" id="jogo-caixa">
+      <div class="jogo__topo">
+        <p class="jogo__dica">Precisa recomeçar? Use o botão ao lado, a qualquer momento.</p>
+        <button type="button" class="botao botao--linha botao--pequeno" id="jogo-reiniciar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Reiniciar o jogo
+        </button>
+      </div>
+      <div class="jogo__hud">
+        <div><small>Etapa</small><b id="hud-etapa">Prevenir</b></div>
+        <div><small>Ações</small><b id="hud-acoes">3</b></div>
+        <div><small>Vento</small><b id="hud-vento"><span class="seta-vento" id="seta-vento">→</span> <span id="vento-txt">leste</span></b></div>
+        <div><small>Paisagem preservada</small><b id="hud-preservada">100%</b></div>
+      </div>
+      <div class="jogo__corpo">
+        <div class="jogo__palco">
+          <div class="grade" id="grade" role="group" aria-label="Paisagem ilustrativa de Tacuru"></div>
+          <p class="jogo__legenda-mapa">Paisagem ilustrativa, não é o mapa real.</p>
+        </div>
+        <div class="jogo__painel" id="painel" aria-live="polite"></div>
+      </div>
+      <ul class="legenda-jogo" aria-label="Legenda">
+        <li><span class="sw sw--cidade"></span>Cidade</li>
+        <li><span class="sw sw--lavoura"></span>Lavoura</li>
+        <li><span class="sw sw--cerrado"></span>Cerrado</li>
+        <li><span class="sw sw--mata"></span>Mata Atlântica</li>
+        <li><span class="sw sw--rio"></span>Rio</li>
+        <li><span class="sw sw--aldeia"></span>Aldeia</li>
+        <li><span class="sw sw--estrada"></span>Estrada</li>
+      </ul>
+    </div>
+    <p class="nota">As situações, as orientações e os canais de denúncia vêm do folder, dos carrosséis, das legendas e do spot da campanha. A Lei Municipal nº 1.807/2025 vale para a zona urbana e o seu entorno.</p>
+  </div>
+</section>
+
+<!-- DENÚNCIA -->
+<section id="denuncia" class="secao denuncia">
+  <div class="faixa">
+    <header class="cab">
+      <p class="etiqueta">Canais de denúncia</p>
+      <h2>Viu fogo? <em>Acione na hora.</em></h2>
+      <p class="lead">Ao identificar um foco de incêndio ou uma queimada irregular, acione imediatamente:</p>
+    </header>
+    <ul class="contatos">
+      <li class="contato contato--193"><p class="contato__quem">Corpo de Bombeiros</p><a class="contato__num" href="tel:193">193</a><button type="button" class="copiar" data-num="193">Copiar</button></li>
+      <li class="contato"><p class="contato__quem">Polícia Militar Ambiental</p><a class="contato__num" href="tel:+556734741751">(67) 3474-1751</a><button type="button" class="copiar" data-num="(67) 3474-1751">Copiar</button></li>
+      <li class="contato"><p class="contato__quem">Defesa Civil Municipal</p><a class="contato__num" href="tel:+5567984152240">(67) 98415-2240</a><button type="button" class="copiar" data-num="(67) 98415-2240">Copiar</button></li>
+      <li class="contato"><p class="contato__quem">Defesa Civil Estadual</p><a class="contato__num" href="tel:+5567996071525">(67) 99607-1525</a><button type="button" class="copiar" data-num="(67) 99607-1525">Copiar</button></li>
+      <li class="contato"><p class="contato__quem">Disque Denúncia Estadual</p><a class="contato__num" href="tel:181">181</a><button type="button" class="copiar" data-num="181">Copiar</button></li>
+    </ul>
+    <p class="nota">Fonte: folder, cartaz, carrosséis e legendas da campanha. Nossa terra, nosso compromisso: previna incêndios.</p>
+  </div>
+</section>
+
+
+<!-- MEMÓRIA -->
+<section id="memoria" class="secao secao--funda">
+  <div class="faixa">
+    <header class="cab">
+      <p class="etiqueta">Memória da campanha</p>
+      <h2>A Campanha <em>Tacuru Sem Fogo</em></h2>
+      <p class="lead">Este site é uma extensão da campanha de educação ambiental realizada pela Prefeitura de Tacuru em 2026. Aqui fica o registro do que foi feito.</p>
+    </header>
+
+    <div class="memoria">
+      <ol class="tempo">
+        <li class="marco marco--feito"><time datetime="2026-10-02">2 de outubro</time><h3>Projeto da campanha</h3><p>Ficha técnica pelos critérios do SisEA/MS, com os materiais, o público, as metas e o orçamento.</p></li>
+        <li class="marco marco--feito"><time datetime="2026-10-15">15 de outubro</time><h3>Campanha nas redes</h3><p>Primeiro carrossel publicado no Instagram e no Facebook da Secretaria Municipal de Meio Ambiente. O segundo estava previsto para 16 de outubro, com republicação nos stories em 21 e 28 de outubro.</p><span class="marco__estado">Post 2 e stories: registro a confirmar</span></li>
+        <li class="marco marco--feito"><time datetime="2026-10-19">19 a 31 de outubro</time><h3>Spot no rádio</h3><p>Veiculado pela emissora local, com as orientações e os canais de denúncia.</p></li>
+        <li class="marco marco--feito"><time datetime="2026-11-03">3 e 4 de novembro</time><h3>Cartazes e folders</h3><p>Cartazes afixados em espaços públicos e escolas, e folders entregues aos alunos em sala de aula.</p></li>
+        <li class="marco marco--futuro"><time datetime="2027">De 2027 em diante</time><h3>Ciclo completo</h3><p>Planejamento até junho, para a campanha cobrir toda a estiagem, de julho a outubro.</p></li>
+      </ol>
+      <div class="memoria__lado">
+        <dl class="resultados">
+          <div><dt>Cartazes A3 afixados</dt><dd class="num">33</dd></div>
+          <div><dt>Folders entregues</dt><dd class="num">318</dd></div>
+          <div><dt>Carrosséis nas redes</dt><dd class="num">2</dd></div>
+          <div><dt>Segundos de spot</dt><dd class="num">48</dd></div>
+        </dl>
+        <p class="nota">Fonte: Resumo de execução e relatório de resultados da campanha, NOVAeng (2026).</p>
+      </div>
+    </div>
+
+    <h3 class="sub">Ouça o spot</h3>
+    <div class="spot-mem">
+      <div class="player">
+        <div class="player__linha">
+          <button type="button" class="player__play" id="play" aria-label="Tocar o spot">
+            <svg viewBox="0 0 24 24" aria-hidden="true" id="ico-play"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" id="ico-pausa" hidden><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/></svg>
+          </button>
+          <canvas id="onda" aria-label="Forma de onda do spot. Clique para avançar ou voltar." role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="48" aria-valuenow="0"></canvas>
+        </div>
+        <div class="player__tempo"><span id="t-atual">0:00</span><span id="t-total">0:48</span></div>
+        <audio id="audio" preload="metadata" src="assets/audio/spot-tacuru-sem-fogo.mp3"></audio>
+        <div class="transcricao" id="transcricao" aria-label="Texto do spot">
+          <p><span>O fogo pode começar em segundos, mas seus impactos duram muito mais.</span> <span>Bitucas de cigarro, queimadas mal controladas e o descarte inadequado de materiais podem colocar em risco a vegetação, os animais, as propriedades e a população.</span> <span>Em Tacuru, prevenir incêndios é cuidar do Cerrado, da Mata Atlântica e de toda a vida que depende desses ambientes.</span> <span>Faça a sua parte. Evite o fogo. Proteja Tacuru.</span></p>
+          <p><span>Ao identificar um foco de incêndio ou uma queimada irregular, denuncie.</span> <span>Corpo de Bombeiros, ligue 193. Disque Denúncia Estadual, 181.</span> <span>Ou entre em contato com a Defesa Civil Municipal pelo telefone (67) 98415-2240.</span> <span>Campanha Tacuru Sem Fogo.</span></p>
+        </div>
+    </div>
+
+    <h3 class="sub">Materiais da campanha</h3>
+    <p class="texto-corrido">As peças serviram de base para o conteúdo deste site. Toque para ampliar.</p>
+    <ul class="pecas-mini">
+      <li><button type="button" data-lupa="pecas" data-i="0"><img src="assets/img/pecas/post1-1.webp" alt="Post 1, face 1" width="864" height="1080" loading="lazy"></button></li>
+      <li><button type="button" data-lupa="pecas" data-i="1"><img src="assets/img/pecas/post1-2.webp" alt="Post 1, face 2" width="864" height="1080" loading="lazy"></button></li>
+      <li><button type="button" data-lupa="pecas" data-i="2"><img src="assets/img/pecas/post1-3.webp" alt="Post 1, face 3" width="864" height="1080" loading="lazy"></button></li>
+      <li><button type="button" data-lupa="pecas" data-i="3"><img src="assets/img/pecas/post2-1.webp" alt="Post 2, face 1" width="864" height="1080" loading="lazy"></button></li>
+      <li><button type="button" data-lupa="pecas" data-i="4"><img src="assets/img/pecas/post2-2.webp" alt="Post 2, face 2" width="864" height="1080" loading="lazy"></button></li>
+      <li><button type="button" data-lupa="pecas" data-i="5"><img src="assets/img/pecas/post2-3.webp" alt="Post 2, face 3" width="864" height="1080" loading="lazy"></button></li>
+      <li><button type="button" data-lupa="pecas" data-i="6"><img src="assets/img/pecas/cartaz-a3.webp" alt="Cartaz A3" width="920" height="1300" loading="lazy"></button></li>
+      <li class="pecas-mini__largo"><button type="button" data-lupa="pecas" data-i="7"><img src="assets/img/pecas/folder-interno.webp" alt="Folder tríptico, lado interno" width="1053" height="745" loading="lazy"></button></li>
+    </ul>
+
+    <h3 class="sub">Registro fotográfico</h3>
+    <div class="registros">
+      <figure class="registro">
+        <button type="button" data-lupa="memoria" data-i="0"><img src="assets/img/memoria/cartaz-mural-prefeitura.webp" alt="Cartaz A3 da campanha afixado no mural da Prefeitura Municipal de Tacuru" width="1050" height="1400" loading="lazy"></button>
+        <figcaption>Cartaz no mural da Prefeitura Municipal de Tacuru, novembro de 2026. Foto: Secretaria Municipal de Meio Ambiente.</figcaption>
+      </figure>
+      <div class="registro registro--espera">
+        <div class="espera" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <h4>Folders em sala de aula</h4>
+        <p>Fotos dos alunos com o folder. Entram aqui depois da confirmação da autorização de uso de imagem.</p>
+      </div>
+      <div class="registro registro--espera">
+        <h4>Relatos</h4>
+        <p>Espaço para relatos de professores, alunos, brigadistas e moradores sobre a campanha.</p>
+      </div>
+    </div>
+
+    <details class="ficha-curta">
+      <summary>Ficha técnica da campanha</summary>
+      <dl>
+        <div><dt>Objetivo</dt><dd>Divulgar os impactos das queimadas, as práticas preventivas e os canais de denúncia, sensibilizando a população de Tacuru sobre a prevenção de incêndios para proteger a Unidade de Conservação, as Terras Indígenas e a biodiversidade da Mata Atlântica e do Cerrado.</dd></div>
+        <div><dt>Público</dt><dd>Moradores das áreas urbana e rural, estudantes da rede municipal, produtores rurais, comunidades do entorno da APA da Bacia do Iguatemi em Tacuru e os povos indígenas das aldeias Sassoró e Jaguapiré. Público estimado: cerca de 8.450 pessoas.</dd></div>
+        <div><dt>Modalidade</dt><dd>Campanha, pelos critérios do SisEA/MS: ação temporária ou cíclica de divulgação pública, com intencionalidade educativa.</dd></div>
+        <div><dt>Parceiros</dt><dd>Corpo de Bombeiros Militar de MS, Polícia Militar Ambiental, Defesa Civil, IMASUL (Linha Verde), Sindicato Rural de Tacuru e Polo Base de Tacuru (DSEI-MS/SESAI).</dd></div>
+        <div><dt>Realização</dt><dd>Prefeitura Municipal de Tacuru, Secretaria Municipal de Meio Ambiente.</dd></div>
+        <div><dt>Equipe técnica</dt><dd>Elaboração: NOVAeng Engenharia Ltda. Coordenação executiva: Eng. Amb. Caroline Alves Gil da Costa. Apoio técnico: Eng. Amb. Bárbara Pinheiro Abreu e os estagiários Arthur Simão Silva, Karolina Rodrigues Fernandes, Emanuely Arguelho Minghin e Mydian Moreno Martins. Responsabilidade técnica: Eng. Amb. Diego Lanza Lima.</dd></div>
+      </dl>
+      <p class="nota">Fonte: NOVAeng (2026), Campanha “Tacuru Sem Fogo”: Prevenção a Queimadas e Proteção da UC e das TIs.</p>
+    </details>
+  </div>
+</section>
+
+<!-- OUTROS PROJETOS -->
+<section id="outros-projetos" class="secao">
+  <div class="faixa">
+    <header class="cab">
+      <p class="etiqueta">Educação ambiental em Tacuru</p>
+      <h2>Outros projetos</h2>
+      <p class="lead">A Tacuru Sem Fogo faz parte do conjunto de ações de educação ambiental do município. Cada ação pode ganhar o seu próprio site, que será ligado aqui.</p>
+    </header>
+    <ul class="projetos" id="projetos"></ul>
+    <p class="nota">Fonte: projetos e relatórios das ações de educação ambiental de Tacuru/MS, NOVAeng (2026).</p>
+  </div>
+</section>
+
+<!-- REALIZAÇÃO -->
+<section id="realizacao" class="realizacao">
+  <div class="faixa realizacao__in">
+    <p class="etiqueta">Realização</p>
+    <div class="realizacao__logos">
+      <img src="assets/img/logos/prefeitura-tacuru.webp" alt="Governo Municipal de Tacuru" width="660" height="212">
+      <span class="realizacao__sema">Secretaria Municipal<br>de Meio Ambiente</span>
+      <img class="realizacao__nova" src="assets/img/logos/novaeng.webp" alt="NOVAeng Engenharia" width="360" height="81">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="faixa">
+    <div class="rodape__grade">
+      <div>
+        <p class="rodape__marca">Tacuru <b>sem fogo</b></p>
+        <p>Site de educação ambiental da Prefeitura de Tacuru/MS, por meio da Secretaria Municipal de Meio Ambiente, criado a partir da Campanha Tacuru Sem Fogo, com assessoria técnica da NOVAeng Engenharia.</p>
+        <h3>Referências</h3>
+        <ul class="refs">
+          <li>BRASIL. Lei nº 14.944, de 31 de julho de 2024. Institui a Política Nacional de Manejo Integrado do Fogo. <a href="https://www2.camara.leg.br/legin/fed/lei/2024/lei-14944-31-julho-2024-796016-normaatualizada-pl.pdf" target="_blank" rel="noopener">camara.leg.br</a></li>
+          <li>BRASIL. Lei nº 12.305, de 2 de agosto de 2010. Institui a Política Nacional de Resíduos Sólidos. <a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm" target="_blank" rel="noopener">planalto.gov.br</a></li>
+          <li>ICMBIO; IBAMA; REDE BIOTA CERRADO; UNB. Cartilha sobre Incêndios Florestais e Manejo Integrado do Fogo (MIF). 1. ed. Brasília, 2025. <a href="https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/outros/CartilhasobreIncndiosFlorestaiseMIF_EdioMMA_1_2025_14deAgosto.pdf" target="_blank" rel="noopener">gov.br/icmbio</a></li>
+          <li>MINISTÉRIO DA SAÚDE. Monitoramento de Incêndios Florestais para Vigilância em Saúde, divulgado pela Agência Gov em 21 jul. 2026. <a href="https://agenciagov.ebc.com.br/noticias/202607/15-estados-na-lista-de-focos-de-calor-veja-como-se-cuidar" target="_blank" rel="noopener">agenciagov.ebc.com.br</a></li>
+          <li>IMASUL. Diretoria Florestal. Regras e Plano de Manejo Integrado do Fogo (PMIF), Seminário COMIF 2025. <a href="https://www.imasul.ms.gov.br/wp-content/uploads/2026/02/Regras-e-PMIF-SEMINARIO-COMIF-2025_FINAL.pdf" target="_blank" rel="noopener">imasul.ms.gov.br</a></li>
+          <li>PARANÁ. Defesa Civil. Formação de Brigadistas Escolares, Módulo 5: combate a princípios de incêndio. Curitiba, 2025. <a href="https://www.defesacivil.pr.gov.br/sites/defesa-civil/arquivos_restritos/files/documento/2025-11/modulo_5%20-%2003-11-2025_0.pdf" target="_blank" rel="noopener">defesacivil.pr.gov.br</a></li>
+          <li>CEMTEC; ASBOM. Informativo nº 03/CICOE-PEMIF/2026: monitoramento de incêndios florestais do Estado de Mato Grosso do Sul. Campo Grande, 2026.</li>
+          <li>TACURU. Lei Municipal nº 1.807, de 12 de março de 2025. Dispõe sobre a proibição de queimadas e disposição de resíduos sólidos nas vias públicas e nos imóveis urbanos e seu entorno.</li>
+          <li>NOVAENG. Campanha “Tacuru Sem Fogo”: prevenção a queimadas e proteção da UC e das TIs; roteiro de publicação e resumo de execução. Campo Grande, 2026.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Créditos das imagens</h3>
+        <ul class="creditos">
+          <li>Fogo no início (25/08/2016) e vista aérea em “O que podemos perder” (23/08/2016): Vinícius Mendonça / Ibama, CC BY 2.0, Parque Indígena do Xingu (MT). <a href="https://commons.wikimedia.org/wiki/File:Opera%C3%A7%C3%A3o_Kuarup,_Agosto-2016_(28858178493).jpg" target="_blank" rel="noopener">Topo</a> · <a href="https://commons.wikimedia.org/wiki/File:Opera%C3%A7%C3%A3o_Kuarup,_Agosto-2016_(28855665384).jpg" target="_blank" rel="noopener">Vista aérea</a></li>
+          <li>Rio Paraná e veado na várzea: Erick Caldas Xavier, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Parque_Nacional_de_Ilha_Grande_Erick_Caldas_Xavier_(05).jpg" target="_blank" rel="noopener">Ilha Grande</a> · <a href="https://commons.wikimedia.org/wiki/File:Parque_Estadual_das_V%C3%A1rzeas_do_Rio_Ivinhema_Erick_Caldas_Xavier_(9).jpg" target="_blank" rel="noopener">Várzeas do Ivinhema</a></li>
+          <li>Arara-canindé, no início: Bernard Dupont, CC BY-SA 2.0. <a href="https://commons.wikimedia.org/wiki/File:Blue-and-yellow_Macaw_(Ara_ararauna)_(28311258706).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+          <li>Seriema: Giles Laurent, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:174_Red-legged_seriema_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+          <li>Rio Amambai: Erivelton Miranda, CC BY-SA 3.0, recortada. <a href="https://commons.wikimedia.org/wiki/File:Rio_Amambai_MS_-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+          <li>Mapa: NOVAeng, com dados da Funai (2026) e do IBGE. Satélite: contém dados modificados do Copernicus Sentinel (2026), processados pela NOVAeng.</li>
+          <li>Peças da campanha: NOVAeng (2026), com os créditos de cada foto conforme o roteiro de publicação.</li>
+          <li>Licenças: <a href="https://creativecommons.org/licenses/by/2.0/deed.pt-br" target="_blank" rel="noopener">CC BY 2.0</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.pt-br" target="_blank" rel="noopener">CC BY-SA 2.0</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Imagens redimensionadas para a web.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="rodape__fim">Prefeitura Municipal de Tacuru/MS · Secretaria Municipal de Meio Ambiente · Assessoria técnica NOVAeng Engenharia · 2026</p>
+  </div>
+</footer>
+
+<dialog class="lupa" id="lupa" aria-label="Imagem ampliada">
+  <figure>
+    <img id="lupa-img" src="" alt="">
+    <figcaption id="lupa-leg"></figcaption>
+  </figure>
+  <div class="lupa__barra">
+    <button type="button" id="lupa-ant">‹ Anterior</button>
+    <button type="button" id="lupa-fechar">Fechar</button>
+    <button type="button" id="lupa-prox">Próxima ›</button>
+  </div>
+</dialog>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/jogo.js"></script>
+<script src="assets/js/aprender.js"></script>
+
+</body></html>
