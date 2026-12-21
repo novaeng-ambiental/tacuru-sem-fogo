@@ -189,13 +189,7 @@
 
   /* Outros projetos */
   var projetos = [
-    { tipo: 'Campanha', nome: 'Tacuru Sem Fogo', txt: 'Prevenção a queimadas e proteção da APA da Bacia do Iguatemi e das TIs Sassoró e Jaguapiré.', estado: 'Você está aqui', atual: true },
-    { tipo: 'Campanha', nome: 'Água é Vida', txt: 'Conservação dos recursos hídricos, das áreas úmidas e da Bacia do Rio Iguatemi, com arte institucional e spot de rádio.', estado: 'Projeto elaborado' },
-    { tipo: 'Ação pontual', nome: 'Rio Vivo: Conversando sobre os Rios de Tacuru', txt: 'Em alusão ao Dia do Rio, 24 de novembro, com uma turma do 7º ano e o painel coletivo “Retrato do Rio”.', estado: 'Projeto elaborado' },
-    { tipo: 'Ação pontual', nome: 'Conexões da Biodiversidade: Quem Vive Onde?', txt: 'A fauna, a biodiversidade e a conservação dos ambientes naturais, com a comunidade escolar.', estado: 'Projeto elaborado' },
-    { tipo: 'Ação pontual', nome: 'Agosto Cinza', txt: 'Peça educativa nas redes da Prefeitura sobre prevenção e combate a incêndios e a Lei Municipal nº 1.807/2025.', estado: 'Realizada em 2026' },
-    { tipo: 'Ação pontual', nome: 'Oficina de Graffiti: Arte, Cultura e Cuidado com o Meio Ambiente', txt: 'Estudantes de escolas urbanas e indígenas pintaram o muro da Escola Municipal Prof.ª Cecília Mutsumi Honda Perecin, com o Itaipu Parquetec e a Itaipu Binacional.', estado: 'Realizada em 2026' },
-    { tipo: 'Ação pontual', nome: 'Dia Mundial da Água', txt: 'Palestras no CEI Sorriso da Criança e na Escola Municipal Professora Cecília, com o Coletivo Educador e a Sanesul.', estado: 'Realizada em 2026' }
+    { tipo: 'Campanha', nome: 'Tacuru Sem Fogo', txt: 'Prevenção a queimadas e proteção da APA da Bacia do Iguatemi e das TIs Sassoró e Jaguapiré.', estado: 'Você está aqui', atual: true }
   ];
   var ul = document.getElementById('projetos');
   if (ul) {
